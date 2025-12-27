@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espaço de Descanso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- TELA INICIAL -->
+    <div class="tela-inicial" id="telaInicial">
+        <div class="container-inicial">
+            <h1 class="texto-inicial">Fiz isso pra você</h1>
+            <button class="botao-principal" id="botaoTocar">Tocar</button>
+        </div>
+    </div>
+
+    <!-- OVERLAY DE DESCANSO -->
+    <div class="overlay-descanso" id="overlayDescanso"></div>
+
+    <!-- SIDEBAR DE ÁUDIOS -->
+    <div class="sidebar-audios" id="sidebarAudios">
+        <div class="sidebar-header">
+            <span>Escolher</span>
+        </div>
+        <div class="sidebar-content">
+            <div class="audio-item" data-audio="1">1</div>
+            <div class="audio-item" data-audio="2">2</div>
+            <div class="audio-item" data-audio="3">3</div>
+            <div class="audio-item" data-audio="4">4</div>
+            <div class="audio-item" data-audio="5">5</div>
+            <div class="audio-item" data-audio="6">6</div>
+        </div>
+    </div>
+
+    <!-- CONTAINER DE FRASES ALEATÓRIAS -->
+    <div class="frases-container" id="frasesContainer"></div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
